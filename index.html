@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japan | Land of the Rising Sun</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: #0d0d11;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header { 
+            background: rgba(13, 13, 17, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 5%; 
+            position: fixed; 
+            width: 100%; 
+            top: 0; 
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { font-weight: 700; color: #00f2fe; font-size: 1.5rem; letter-spacing: 2px; }
+
+        nav ul { list-style: none; display: flex; gap: 20px; }
+
+        nav a { 
+            text-decoration: none; 
+            color: #ffffff; 
+            font-size: 0.8rem; 
+            text-transform: uppercase;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: #00f2fe; }
+
+        section { 
+            padding: 100px 10% 60px 10%; 
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(13,13,17,1)), 
+                        url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1920&q=80') center/cover;
+            text-align: center;
+        }
+        .hero h1 { font-size: 5rem; letter-spacing: 15px; margin-bottom: 20px; color: #ffffff; }
+        .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto 40px auto; color: #ccc; }
+
+        .section-title { 
+            font-size: 2.5rem; 
+            margin-bottom: 50px; 
+            text-align: center;
+            color: #00f2fe;
+            font-weight: 700;
+        }
+
+        .content-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 40px;
+            border: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .text-side { flex: 1; }
+        .image-side { flex: 1; }
+        
+        .img-box { 
+            width: 100%; 
+            height: 350px; 
+            object-fit: cover; 
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .info-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 20px; 
+        }
+        .small-card { 
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .small-card i { font-size: 2.5rem; color: #00f2fe; margin-bottom: 15px; }
+
+        .ref-list { background: #1a1a1e; padding: 30px; border-radius: 15px; list-style: none; }
+        .ref-list li { margin-bottom: 10px; color: #aaa; font-size: 0.9rem; }
+
+        footer { text-align: center; padding: 40px; border-top: 1px solid #222; font-size: 0.8rem; color: #555; }
+
+        @media (max-width: 992px) {
+            .content-card { flex-direction: column; text-align: center; }
+            .hero h1 { font-size: 3rem; letter-spacing: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">JAPAN</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#geography">Geography</a></li>
+                <li><a href="#culture">Culture</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="#economy">Economy</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>JAPAN</h1>
+        <p>Discover a technologically advanced nation famous for its rich traditions, unique culture, and global economic influence.</p>
+        
+        <div class="info-grid">
+            <div class="small-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Flag_of_Japan.svg" width="80" style="margin-bottom:10px; border: 1px solid #333;">
+                <h3>National Flag</h3>
+                <p>The Hinomaru - "Circle of the Sun"</p>
+            </div>
+            <div class="small-card">
+                <i class="fas fa-users"></i>
+                <h3>Population</h3>
+                <p>Approximately 125.7 Million (Current Data)</p>
+            </div>
+            <div class="small-card">
+                <i class="fas fa-city"></i>
+                <h3>Capital</h3>
+                <p>Tokyo (World's most populous metropolitan area)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="geography">
+        <h2 class="section-title">Land & Geography</h2>
+        <div class="content-card">
+            <div class="image-side">
+                <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c6d?auto=format&fit=crop&w=800" class="img-box" alt="Mt Fuji">
+            </div>
+            <div class="text-side">
+                <h3>The Japanese Archipelago</h3>
+                <p>Japan is located in East Asia and consists of an archipelago of 6,852 islands.</p>
+                <ul style="margin-top:20px; list-style: none;">
+                    <li><i class="fas fa-snowflake" style="color:#00f2fe"></i> <b>Climate:</b> Temperate maritime with four distinct seasons.</li>
+                    <li><i class="fas fa-mountain" style="color:#00f2fe"></i> <b>Terrain:</b> 75% mountainous with 108 active volcanoes.</li>
+                    <li><i class="fas fa-map-marker-alt" style="color:#00f2fe"></i> <b>Highest Point:</b> Mount Fuji (3,776 meters).</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="culture">
+        <h2 class="section-title">People & Culture</h2>
+        <div class="info-grid">
+            <div class="small-card">
+                <i class="fas fa-language"></i>
+                <h3>Language & Religion</h3>
+                <p>Japanese is the primary language. Shintoism and Buddhism are the major religions practiced by the people.</p>
+            </div>
+            <div class="small-card">
+                <i class="fas fa-utensils"></i>
+                <h3>Traditions</h3>
+                <p>Famous for its unique tea ceremonies, Kimono (traditional dress), and world-class Sushi.</p>
+            </div>
+            <div class="small-card">
+                <i class="fas fa-tv"></i>
+                <h3>Arts</h3>
+                <p>A global hub for Anime, Manga, and traditional performing arts like Kabuki.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="history">
+        <h2 class="section-title">History & Government</h2>
+        <div class="content-card" style="flex-direction: row-reverse;">
+            <div class="image-side">
+                <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=800" class="img-box" alt="Japanese Castle">
+            </div>
+            <div class="text-side">
+                <h3>Political System</h3>
+                <p>Japan is a Parliamentary Democracy with a Constitutional Monarchy.</p>
+                <p style="margin-top:15px;">The Emperor is the symbol of the state, while the Prime Minister leads the executive branch of the government.</p>
+                <p style="margin-top:15px;">Its history reflects a journey from feudal Samurai rule to becoming a leading modern democracy.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="economy">
+        <h2 class="section-title">Economy & Tourism</h2>
+        <div class="info-grid">
+            <div class="small-card">
+                <i class="fas fa-robot"></i>
+                <h3>Industries</h3>
+                <p>A pioneer in robotics, automotive manufacturing, and consumer electronics.</p>
+            </div>
+            <div class="small-card">
+                <i class="fas fa-camera-retro"></i>
+                <h3>Tourism</h3>
+                <p>Top destinations include Kyoto's historic temples, Osaka Castle, and the Tokyo Skytree.</p>
+            </div>
+            <div class="small-card">
+                <i class="fas fa-globe"></i>
+                <h3>Global Trade</h3>
+                <p>One of the world's largest economies, maintaining strong trade relations globally.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="references">
+        <h2 class="section-title">References</h2>
+        <ul class="ref-list">
+            <li>1. Ministry of Foreign Affairs of Japan - Official Country Statistics.</li>
+            <li>2. Japan National Tourism Organization (JNTO) - Cultural and Travel Resources.</li>
+            <li>3. World Bank Open Data - Economic Performance and Population Reports.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>University Project for Educational Purposes | Pamantasan ng Cabuyao © 2026</p>
+    </footer>
+
+</body>
+</html>
